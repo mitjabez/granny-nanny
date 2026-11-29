@@ -34,6 +34,10 @@ The default environment targets the 1 MB ESP-01. For a 512 KB module, use `pio r
 
 The [KiCad schematic](hardware/granny-nanny.kicad_sch) and its [PDF export](hardware/granny-nanny-schematic.pdf) document the current circuit on the hand-wired board.
 
+### PCB layout reference
+
+The [KiCad PCB layout](hardware/granny-nanny.kicad_pcb) was imported from Eagle and retains the original component placement, with R6 added. It still has the old VR2-to-GPIO2 copper, and the routes from VR2 to RXD and from R6 to GPIO2 are incomplete. The layout is for reference only. A fabrication revision would require completing the routing and resolving the remaining design-rule violations.
+
 ## ESP-01 sensor wiring
 
 The original Eagle design is in Git history. It connected the `VR2` wiper to `GPIO2` and used `PHOTO_PIN 2`. Darkness or a disconnected photocell could pull `GPIO2` low and prevent boot.
