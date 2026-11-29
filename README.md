@@ -12,16 +12,22 @@ The app consists of 2 parts located in `src/`:
 
 # esp8266_monitor
 
-## Prerequisites:
+## Prerequisites
 
-- Copy `config.h.example` to `config.h` and edit all values marked with `CHANGEME`.
-- https://github.com/plerup/makeEspArduino
+- Install [PlatformIO Core](https://docs.platformio.org/en/stable/core/installation/index.html).
+- In `src/esp8266_monitor/`, copy `config.h.example` to `config.h` and fill in the `CHANGEME` values. If you already have a `config.h`, set `PHOTO_PIN` to `3` for the rewired board.
 
-## Build
+## Build, upload, and monitor
 
-    make
+Run these commands from the repository root. Put the ESP-01 in programming mode on the UART adapter before uploading. After uploading, switch to run mode, open the monitor, and reset the module to see its startup logs.
 
-    make flash
+```sh
+pio run
+pio run -t upload
+pio device monitor
+```
+
+The default environment targets the 1 MB ESP-01. For a 512 KB module, use `pio run -e esp01` and `pio run -e esp01 -t upload`.
 
 
 # Hardware
@@ -30,11 +36,31 @@ Eagle PCB and schematic files (plus exported PDFs) are in `hardware/`:
 - `hardware/granny-nanny.sch` / `hardware/granny-nanny-schematic.pdf` — Schematic
 - `hardware/granny-nanny.brd` / `hardware/granny-nanny-board.pdf` — PCB layout
 
-## Known issue: must be powered on in the light
+## ESP-01 sensor wiring
 
-The photocell voltage divider (`R1` + `VR2`) is wired to `GPIO2` on the ESP-01. Because `GPIO2` is a boot-strapping pin that must be `HIGH` at startup, powering on or rebooting the device in the dark (or with the photocell disconnected) allows `VR2` to pull `GPIO2` `LOW`, causing the ESP-01 to hang on boot with both the red and blue LEDs constantly lit.
+The Eagle files show the original wiring, with the `VR2` wiper connected to `GPIO2`. That layout used `PHOTO_PIN 2`. Darkness or a disconnected photocell could pull `GPIO2` low and prevent boot.
 
-Make sure there is enough light on the sensor when turning the device on. Once booted, darkness is handled normally.
+### Current board wiring
+
+```text
+     3.3 V
+       |
+ [R1 photocell]
+       |
+      CCW
+       |
+ [VR2 10 k] <--- wiper --- RX (GPIO3) on ESP-01
+       |
+       CW
+       |
+      GND
+
+ 3.3 V ---[10 k pull-up]--- GPIO2 on ESP-01
+```
+
+The original connection from the `VR2` wiper to `GPIO2` is disconnected. A jumper connects the wiper to `RX` (`GPIO3`), and a 10 kΩ resistor pulls `GPIO2` up to regulated 3.3 V. The `R1` photocell is soldered directly to the board. The outer legs of `VR2` connect to `R1` and ground as shown above.
+
+The firmware on this board uses `PHOTO_PIN 3`. The ESP-01 is programmed off the sensor PCB because the sensor circuit shares the UART RX pin.
 
 
 # http_iot_streamer

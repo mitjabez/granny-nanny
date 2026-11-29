@@ -27,7 +27,7 @@ void initWifi() {
 
 void setup() {
     pinMode(PHOTO_PIN, INPUT);
-    Serial.begin(115200);
+    Serial.begin(115200, SERIAL_8N1, SERIAL_TX_ONLY);
     initWifi();
     lastHttpUpdateTimer.start();
 }

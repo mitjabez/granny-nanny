@@ -3,7 +3,7 @@
 
 // How often to send data
 #define UPDATE_INTERVAL_MS 60000
-#define PHOTO_PIN 2
+#define PHOTO_PIN 3 // ESP-01 RX (GPIO3)
 #define TIMEOUT 10000
 
 // How long does the light need to be on, to be detected
