@@ -21,3 +21,9 @@ config.h
 *.pro
 eagle.epf
 
+# KiCad local state and reports
+/hardware/.history/
+/hardware/DRC.rpt
+*.kicad_prl
+~*.kicad_*.lck
+

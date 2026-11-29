@@ -1,0 +1,246 @@
+(footprint "TRIMPOT-PTH-3386U"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Trimpot - PTH, Trimpot w/ finger-adjustable knob\n\nhttps://www.sparkfun.com/products/9806 Trimpot 10K with Knob (COM-09806)\n\nhttp://www.sparkfun.com/datasheets/Components/General/TSR-3386.pdf Datasheet")
+	(property "Reference" "REF**"
+		(at 0 -4.953 0)
+		(layer "F.SilkS")
+		(uuid "0834778f-0660-45d1-a224-2a5629c9c5eb")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "TRIMPOT-PTH-3386U"
+		(at 0 4.572 0)
+		(layer "F.Fab")
+		(uuid "7bb052ae-aef5-4dc8-9f0c-80b8b65ba0b9")
+		(effects
+			(font
+				(size 0.48768 0.48768)
+				(thickness 0.12192)
+			)
+			(justify top)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90cee27c-8a8a-472c-af75-5e2a4734357e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed7534d8-e9c4-4008-bd79-09aaeac5ac27")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.765 -4.765)
+		(end -4.765 4.765)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b20f816d-79f1-4303-8105-52bec769be4d")
+	)
+	(fp_line
+		(start -4.765 4.765)
+		(end -4 4.765)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f07958ec-3317-4a3d-a9b4-aec11a58de3b")
+	)
+	(fp_line
+		(start -4 4.365)
+		(end 4 4.365)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a813098-712c-4217-9636-56c288d471a6")
+	)
+	(fp_line
+		(start -4 4.765)
+		(end -4 4.365)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6272aa04-dc77-4c88-aa36-57fd60b724f7")
+	)
+	(fp_line
+		(start 4 4.365)
+		(end 4 4.765)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3044eaff-912f-4af6-ba85-6ac65540c56d")
+	)
+	(fp_line
+		(start 4 4.765)
+		(end 4.765 4.765)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e52dee2c-813b-4af9-b9bc-c3a8d87ec602")
+	)
+	(fp_line
+		(start 4.765 -4.765)
+		(end -4.765 -4.765)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13d7ee8d-78bf-48d0-9cf0-1e839b1c9175")
+	)
+	(fp_line
+		(start 4.765 4.765)
+		(end 4.765 -4.765)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f16b0b74-2745-462e-a6f4-fe08119ccaab")
+	)
+	(fp_line
+		(start -1.5 -2.2)
+		(end -0.5 -2.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eefb74cd-43e9-4f1e-8ae6-8986a1e6ea14")
+	)
+	(fp_line
+		(start -0.5 -2.2)
+		(end -0.5 1.8)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1858d89d-69f2-4f68-9474-024f6763f393")
+	)
+	(fp_line
+		(start -0.5 1.8)
+		(end 0.5 1.8)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1e8aadb5-5300-4aeb-9463-7418778167d9")
+	)
+	(fp_line
+		(start 0 -3.7)
+		(end -1.5 -2.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "11d56024-5cd6-4f65-81e8-56dbce3ecc8f")
+	)
+	(fp_line
+		(start 0.5 -2.2)
+		(end 1.5 -2.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9fb63344-c013-4723-acea-523e1e5aa45d")
+	)
+	(fp_line
+		(start 0.5 1.8)
+		(end 0.5 -2.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54066d3a-d130-486a-9cbd-47a70f9891f7")
+	)
+	(fp_line
+		(start 1.5 -2.2)
+		(end 0 -3.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bcfb77d6-b3ac-4c2f-a385-aa60243d174e")
+	)
+	(fp_circle
+		(center 0 -0.575)
+		(end 4 -0.575)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "fda4c5c8-59e8-4b3e-bae6-51cdd5ea2950")
+	)
+	(pad "1" thru_hole rect
+		(at -2.54 0.015)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "1a7e534e-626f-4841-9700-41a6fd02a257")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0.015)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "6e220dfd-c996-45a1-9f22-5f84d0a39f51")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0.015)
+		(size 1.8796 1.8796)
+		(drill 1.016)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.1016)
+		(thermal_bridge_angle 0)
+		(uuid "001f9b5a-b261-4c14-91d2-a8be4b248e5b")
+	)
+	(embedded_fonts no)
+)
